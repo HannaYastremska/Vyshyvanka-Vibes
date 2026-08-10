@@ -3,233 +3,875 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vyshyvanka-Vibes</title>
+    <title>Vyshyvanka</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
+      integrity="sha512-q6WgHqiHlKyOqslT/lgBgodhd03Wp4BEqKeW6nNtlOY4quzyG3VoQKFrieaCeSnuVseNKRGpGeDU3qPmabCANg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
   </head>
   <body>
-    <header>
-      <a href="./index.html"
-        ><img src="./images/logo.svg" alt="Logo Vyshyvanka" width="44"
-      /></a>
-      <nav>
-        <ul>
-          <li><a href="#about">About us</a></li>
-          <li><a href="#collection">Our collection </a></li>
-          <li><a href="#order">Customer order</a></li>
-          <li><a href="#testimonials">Testimonials</a></li>
+    <header class="header">
+      <div class="container header-container">
+        <a class="logo" href="./index.html"
+          ><img
+            class="logo-svg"
+            src="./images/logo.svg"
+            alt="Logo Vyshyvanka"
+            width="44"
+        /></a>
+        <nav class="nav">
+          <ul class="nav-list list">
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#collection">Our collection</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#order">Customer order</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#testimonials">Testimonials</a>
+            </li>
+          </ul>
+        </nav>
+        <address class="address">
+          <a class="phone" href="tel:+380684439426">+380 (68) 443-94-26</a>
+        </address>
+        <ul class="soc-list">
+          <li class="soc-item">
+            <a class="soc-link" href="..." target="_blank">
+              <svg width="28" height="28">
+                <use href="./images/icons.svg#icon-facebook"></use>
+              </svg>
+            </a>
+          </li>
+          <li class="soc-item">
+            <a class="soc-link" href="..." target="_blank">
+              <svg width="28" height="28">
+                <use href="./images/icons.svg#icon-instagram"></use>
+              </svg>
+            </a>
+          </li>
+          <li class="soc-item">
+            <a class="soc-link" href="..." target="_blank">
+              <svg width="28" height="28">
+                <use href="./images/icons.svg#icon-youtube"></use>
+              </svg>
+            </a>
+          </li>
         </ul>
-      </nav>
-      <address><a href="tel:+380684439426">+380 (68) 443-94-26</a></address>
-      <ul>
-        <li>
-          <a href=""
-            ><img src="./images/facebook-icons-1.png" alt="" />facebook</a
-          >
-        </li>
-        <li>
-          <a href=""
-            ><img src="./images/instagram-icons-2.png" alt="" />instagram</a
-          >
-        </li>
-        <li>
-          <a href=""
-            ><img src="./images/youtube-icons-3.png" alt="" />youtube</a
-          >
-        </li>
-      </ul>
+      </div>
     </header>
     <main>
       <!--Hero section-->
-      <section>
-        <a href="./index.html"
-          ><img
+      <section class="hero">
+        <div class="container hero-container">
+          <img
             src="./images/girl_photo1.jpg"
-            alt="girl photo1 in hero"
+            alt="Girl in a vyshyvanka"
             width="392"
-            height="545"
-        /></a>
-        <h1>
-          Reviving the traditional <span>Ukrainian</span> artistry in every
-          stitch
-        </h1>
-        <button type="button">Order</button>
-        <p>
-          <a href="./index.html"
-            ><img
-              src="./images/star10-section1.png"
-              alt="star10"
-              width="52"
-              height="51"
-          /></a>
-        </p>
-        <p>all embroidery is made by hand</p>
+          />
+          <div class="hero-title-box">
+            <h1 class="hero-title">
+              Reviving the traditional
+              <span class="hero-title-accent">Ukrainian</span> artistry in every
+              stitch.
+            </h1>
+            <a class="hero-link" href="#order"
+              >Order
+              <svg class="order-btn-icon" width="24" height="16">
+                <use href="./images/icons.svg#icon-arrow-up-right"></use></svg
+            ></a>
+          </div>
+          <div class="hero-img-box">
+            <svg class="star-icon" width="52" height="52">
+              <use href="./images/icons.svg#icon-star"></use>
+            </svg>
+            <p class="hero-text">all embroidery is made by hand</p>
+          </div>
+        </div>
       </section>
+
       <!--About Us section-->
-      <section>
-        <section id="about"></section>
-        <h2>About Us</h2>
-        <p>
-          The store "Vyshyvanka Vibes" is a place where traditional Ukrainian
-          vyshyvanka comes to life with new zest and style. Our store offers a
-          wide selection of high-quality and authentic embroidery, which
-          combines the elegance of traditional needlework and modern design.
-        </p>
-        <p>
-          In "Vyshyvanka Vibes" you will find various models of embroidery, from
-          classic to modern, corresponding to the latest fashion trends. Our
-          embroidery is made using natural fabrics and is embroidered by highly
-          qualified craftsmen who convey the beauty of Ukrainian culture in
-          every detail.We believe that vyshyvanka is not just clothing, but a
-          symbol of national pride, the heritage of our ancestors and a way of
-          expressing one's individuality. Each embroidery from "Vyshyvanka
-          Vibes" has its own unique history and symbolism, which gives it a
-          special meaning.
-        </p>
-        <img src="./images/about-us-section2.jpg" alt="About Us" width="594" />
+      <section class="about" id="about">
+        <div class="container about-container">
+          <div class="about-content">
+            <h2 class="about-title">About Us</h2>
+            <div class="about-text-wrapper">
+              <p class="about-text-lead">
+                The store "Vyshyvanka Vibes" is a place where traditional
+                Ukrainian vyshyvanka comes to life with new zest and style. Our
+                store offers a wide selection of high-quality and authentic
+                embroidery, which combines the elegance of traditional
+                needlework and modern design.
+              </p>
+              <p class="about-text">
+                In "Vyshyvanka Vibes" you will find various models of
+                embroidery, from classic to modern, corresponding to the latest
+                fashion trends. Our embroidery is made using natural fabrics and
+                is embroidered by highly qualified craftsmen who convey the
+                beauty of Ukrainian culture in every detail.We believe that
+                vyshyvanka is not just clothing, but a symbol of national pride,
+                the heritage of our ancestors and a way of expressing one's
+                individuality. Each embroidery from "Vyshyvanka Vibes" has its
+                own unique history and symbolism, which gives it a special
+                meaning.
+              </p>
+            </div>
+          </div>
+          <img
+            class="about-img"
+            src="./images/about-us-section2.jpg"
+            alt="Vyshyvanka artisans at work"
+            width="594"
+          />
+        </div>
       </section>
+
       <!--Our collection section-->
-      <section id="collection"></section>
-      <section>
-        <h2>Our collection</h2>
-        <img
-          src="./images/our-collection1-section3.jpg"
-          alt="August Poltava women's blousering"
-          width="380"
-        />
-        <p>August Poltava women's blousering</p>
-        <p>3300 UAH</p>
-        <img
-          src="./images/our-collection2-section3.jpg"
-          alt="Women's blouse Gorgany"
-          width="380"
-        />
-        <p>Women's blouse Gorgany</p>
-        <p>3350 UAH</p>
-        <img
-          src="./images/our-collection3-section3.jpg"
-          alt="Women's blouse Crimea"
-          width="380"
-        />
-        <p>Women's blouse Crimea</p>
-        <p>4000 UAH</p>
-        <img
-          src="./images/our-collection4-section3.jpg"
-          alt="Men's shirt Verkhovina"
-          width="380"
-        />
-        <p>Men's shirt Verkhovina</p>
-        <p>3100 UAH</p>
-        <img
-          src="./images/our-collection5-section3.jpg"
-          alt="Mountain men's shirt"
-          width="380"
-        />
-        <p>Mountain men's shirt</p>
-        <p>3300 UAH</p>
-        <img
-          src="./images/our-collection6-section3.jpg"
-          alt="Men's shirt Yasen"
-          width="380"
-        />
-        <p>Mountain men's shirt</p>
-        <p>1700 UAH</p>
+      <section class="collection section" id="collection">
+        <div class="container">
+          <h2 class="collection-title">Our collection</h2>
+          <ul class="collection-list list">
+            <!-- Картка 1 -->
+            <li class="collection-item">
+              <img
+                src="./images/our-collection1-section3.jpg"
+                alt="August Poltava women's blousering"
+                width="380"
+                height="430"
+              />
+              <div class="collection-content">
+                <h3 class="collection-subtitle">
+                  August Poltava women's blousering
+                </h3>
+                <p class="collection-price">3300 UAH</p>
+              </div>
+            </li>
+
+            <!-- Картка 2 -->
+            <li class="collection-item">
+              <img
+                src="./images/our-collection2-section3.jpg"
+                alt="Women's blouse Gorgany"
+                width="380"
+                height="430"
+              />
+              <div class="collection-content">
+                <h3 class="collection-subtitle">Women's blouse Gorgany</h3>
+                <p class="collection-price">3350 UAH</p>
+              </div>
+            </li>
+
+            <!-- Картка 3 -->
+            <li class="collection-item">
+              <img
+                src="./images/our-collection3-section3.jpg"
+                alt="Women's blouse Crimea"
+                width="380"
+                height="430"
+              />
+              <div class="collection-content">
+                <h3 class="collection-subtitle">Women's blouse Crimea</h3>
+                <p class="collection-price">4000 UAH</p>
+              </div>
+            </li>
+
+            <!-- Картка 4 -->
+            <li class="collection-item">
+              <img
+                src="./images/our-collection4-section3.jpg"
+                alt="Men's shirt Verkhovina"
+                width="380"
+                height="430"
+              />
+              <div class="collection-content">
+                <h3 class="collection-subtitle">Men's shirt Verkhovina</h3>
+                <p class="collection-price">3100 UAH</p>
+              </div>
+            </li>
+
+            <!-- Картка 5 -->
+            <li class="collection-item">
+              <img
+                src="./images/our-collection5-section3.jpg"
+                alt="Mountain men's shirt"
+                width="380"
+                height="430"
+              />
+              <div class="collection-content">
+                <h3 class="collection-subtitle">Mountain men's shirt</h3>
+                <p class="collection-price">3300 UAH</p>
+              </div>
+            </li>
+
+            <!-- Картка 6 -->
+            <li class="collection-item">
+              <img
+                src="./images/our-collection6-section3.jpg"
+                alt="Men's shirt Yasen"
+                width="380"
+                height="430"
+              />
+              <div class="collection-content">
+                <h3 class="collection-subtitle">Men's shirt Yasen</h3>
+                <p class="collection-price">1700 UAH</p>
+              </div>
+            </li>
+          </ul>
+        </div>
       </section>
 
-      <!--Portfolio section-->
-      <section>
-        <h2>Portfolio</h2>
-        <img src="./images/girl-section4.jpg" alt="Portfolio" width="1282" />
+      <!-- PORTFOLIO -->
+      <section class="portfolio">
+        <div class="container portfolio-container">
+          <h2 class="visually-hidden">Portfolio</h2>
+          <img
+            class="portfolio-img"
+            src="./images/girl-section4.jpg"
+            alt="Woman in a stylish green vyshyvanka"
+          />
+        </div>
       </section>
 
-      <!--Customer order section-->
-      <section id="order"></section>
-      <section>
-        <img
-          src="./images/order-section5.jpg"
-          alt="Order section"
-          width="588"
-        />
-        <h2>
-          <span>Your order</span> is our priority: Personalized approach and
-          quality of service
-        </h2>
-        <form action="/submit" method="post">
-          <label>
-            <textarea
-              name="full name"
-              rows="1"
-              placeholder="Enter your full name"
-            ></textarea>
-          </label>
-        </form>
-        <form action="/submit" method="post">
-          <label>
-            <textarea
-              name="email"
-              rows="1"
-              placeholder="Enter your email"
-            ></textarea>
-          </label>
-        </form>
-        <form action="/submit" method="post">
-          <label>
-            <textarea name="comment" rows="5" placeholder="Comments"></textarea>
-          </label>
-        </form>
-        <button type="button">SEND</button>
+      <!--Customer Order section-->
+      <section class="order section" id="order">
+        <div class="container order-container">
+          <!-- Зображення зліва -->
+          <img
+            class="order-img"
+            src="./images/order-section5.jpg"
+            alt="Detailed embroidery"
+            width="588"
+          />
+
+          <!-- Блок з контентом справа -->
+          <div class="order-content">
+            <h2 class="order-title">
+              <span class="order-title-accent">Your order</span> is our
+              priority: Personalized approach and quality of service
+            </h2>
+
+            <form class="order-form">
+              <input
+                type="text"
+                class="order-input"
+                placeholder="Enter your full name"
+              />
+              <input
+                type="email"
+                class="order-input"
+                placeholder="Enter your email"
+              />
+              <textarea
+                class="order-textarea"
+                placeholder="Comments"
+              ></textarea>
+
+              <button type="submit" class="order-btn">
+                SEND
+                <svg class="order-btn-icon" width="24" height="16">
+                  <use href="./images/icons.svg#icon-arrow-up-right"></use>
+                </svg>
+              </button>
+            </form>
+          </div>
+        </div>
       </section>
 
       <!--Testimonials section-->
-      <section id="testimonials">
-        <h2>Testimonials</h2>
-        <img
-          src="./images/ellipse1-maria-tkachuk.png"
-          alt="testimonials1"
-          width="64"
-        />
-        <h3>Maria Tkachuk</h3>
-        <p>
-          I was pleasantly surprised by the variety of embroidery offered by
-          Vyshyvanka Vibes. They have models for every taste - from classic to
-          modern. I bought an embroidered dress to celebrate a special occasion
-          and received impeccable service and refinement in every detail.
-        </p>
-        <img
-          src="./images/ellipse2-sergey-rybachok.png"
-          alt="testimonials2"
-          width="64"
-        />
-        <h3>Sergey Rybachok</h3>
-        <p>
-          Vyshyvanka Vibes exceeds all my expectations! Their vyshyvanka are
-          simply masterpieces! I fell in love with the quality of the materials
-          and the skill of the artisans behind each product. This is my favorite
-          embroidery shop where I always find something special and unique.
-        </p>
-        <img
-          src="./images/ellipse3-natalia-chatuk.png"
-          alt="testimonials3"
-          width="64"
-        />
-        <h3>Natalia Chatuk</h3>
-        <p>
-          Vyshyvanka Vibes is a real find for everyone who appreciates Ukrainian
-          culture. Their embroidery reflects the spirit and traditions of our
-          people. I not only buy embroidered shirts for myself, but also give
-          them to my friends abroad as a symbol of our beauty and national
-          pride.
-        </p>
+      <section class="testimonials">
+        <div class="container">
+          <h2 class="testimonials-title">Testimonials</h2>
+          <ul class="testimonials-list list">
+            <li class="testimonials-item">
+              <!-- Фото клієнта1 -->
+              <img
+                class="testimonials-img"
+                src="./images/ellipse1-maria-tkachuk.png"
+                alt="Maria Tkachuk"
+                width="64"
+                height="64"
+              />
+
+              <div class="testimonials-content">
+                <h3 class="testimonials-name">Maria Tkachuk</h3>
+                <p class="testimonials-text">
+                  "I was pleasantly surprised by the variety of embroidery
+                  offered by Vyshyvanka Vibes. They have models for every taste
+                  - from classic to modern. I bought an embroidered dress to
+                  celebrate a special occasion and received impeccable service
+                  and refinement in every detail. "
+                </p>
+              </div>
+            </li>
+
+            <li class="testimonials-item">
+              <!-- Фото клієнта2 -->
+              <img
+                class="testimonials-img"
+                src="./images/ellipse2-sergey-rybachok.png"
+                alt="Sergey Rybachok"
+                width="64"
+                height="64"
+              />
+
+              <div class="testimonials-content">
+                <h3 class="testimonials-name">Sergey Rybachok</h3>
+                <p class="testimonials-text">
+                  "Vyshyvanka Vibes exceeds all my expectations! Their
+                  vyshyvanka are simply masterpieces! I fell in love with the
+                  quality of the materials and the skill of the artisans behind
+                  each product. This is my favorite embroidery shop where I
+                  always find something special and unique."
+                </p>
+              </div>
+            </li>
+
+            <li class="testimonials-item">
+              <!-- Фото клієнта3 -->
+              <img
+                class="testimonials-img"
+                src="./images/ellipse3-natalia-chatuk.png"
+                alt="Natalia Chatuk"
+                width="64"
+                height="64"
+              />
+
+              <div class="testimonials-content">
+                <h3 class="testimonials-name">Natalia Chatuk</h3>
+                <p class="testimonials-text">
+                  "Vyshyvanka Vibes is a real find for everyone who appreciates
+                  Ukrainian culture. Their embroidery reflects the spirit and
+                  traditions of our people. I not only buy embroidered shirts
+                  for myself, but also give them to my friends abroad as a
+                  symbol of our beauty and national pride."
+                </p>
+              </div>
+            </li>
+          </ul>
+        </div>
       </section>
     </main>
-    <footer>
-      <nav>
-        <ul>
-          <li><a href="#about">About us</a></li>
-          <li><a href="#collection">Our collection</a></li>
-          <li><a href="#order">Customer order</a></li>
-          <li><a href="#testimonials">Testimonials</a></li>
-        </ul>
-      </nav>
-      <h2>A touch of <span>Ukrainian</span> culture in every embroidery</h2>
+
+    <footer class="footer">
+      <div class="container footer-container">
+        <!-- Ліва частина: Навігація + Слоган -->
+        <div class="footer-content">
+          <nav class="footer-nav">
+            <ul class="footer-nav-list list">
+              <li><a class="footer-nav-link" href="#about">About us</a></li>
+              <li>
+                <a class="footer-nav-link" href="#collection">Our collection</a>
+              </li>
+              <li>
+                <a class="footer-nav-link" href="#order">Customer order</a>
+              </li>
+              <li>
+                <a class="footer-nav-link" href="#testimonials">Testimonials</a>
+              </li>
+            </ul>
+          </nav>
+
+          <h2 class="footer-slogan">
+            A touch of <span class="footer-accent">Ukrainian</span> culture in
+            every embroidery
+          </h2>
+        </div>
+
+        <div class="footer-ornament">
+          <svg
+            width="595"
+            height="528"
+            viewBox="0 0 595 528"
+            class="ornament-svg"
+          >
+            <g clip-path="url(#clip0_37_3072)">
+              <path
+                d="M352.954 372.23H334.397V353.394H352.954V372.23Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M241.614 372.23H223.057V353.394H241.614V372.23Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M223.057 372.23H204.499V353.394H223.057V372.23Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M204.499 372.23H185.941V353.394H204.499V372.23Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M37.4813 372.23H18.9238V353.394H37.4813V372.23Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M18.9242 372.23H0.366699V353.394H18.9242V372.23Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M315.84 353.395H297.282V334.558H315.84V353.395Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M278.729 353.395H260.171V334.558H278.729V353.395Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M111.711 353.395H93.1538V334.558H111.711V353.395Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M18.9242 353.395H0.366699V334.558H18.9242V353.395Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M334.397 334.558H315.839V315.722H334.397V334.558Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M315.84 334.558H297.282V315.722H315.84V334.558Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M278.729 334.558H260.171V315.722H278.729V334.558Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M260.172 334.558H241.614V315.722H260.172V334.558Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M130.269 334.558H111.711V315.722H130.269V334.558Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M111.711 334.558H93.1538V315.722H111.711V334.558Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M352.954 315.722H334.397V296.886H352.954V315.722Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M334.397 315.722H315.839V296.886H334.397V315.722Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M260.172 315.722H241.614V296.886H260.172V315.722Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M241.614 315.722H223.057V296.886H241.614V315.722Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M148.827 315.722H130.269V296.886H148.827V315.722Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M130.269 315.722H111.711V296.886H130.269V315.722Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M111.711 315.722H93.1538V296.886H111.711V315.722Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M352.954 296.886H334.397V278.05H352.954V296.886Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M241.614 296.886H223.057V278.05H241.614V296.886Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M223.057 296.886H204.499V278.05H223.057V296.886Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M148.827 296.886H130.269V278.05H148.827V296.886Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M130.269 296.886H111.711V278.05H130.269V296.886Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M223.057 278.05H204.499V259.214H223.057V278.05Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M204.499 278.05H185.941V259.214H204.499V278.05Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M148.827 278.05H130.269V259.214H148.827V278.05Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M93.1542 278.05H74.5967V259.214H93.1542V278.05Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M74.5966 278.05H56.0391V259.214H74.5966V278.05Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M56.0389 278.05H37.4814V259.214H56.0389V278.05Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M204.499 259.214H185.941V240.378H204.499V259.214Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M185.942 259.214H167.384V240.378H185.942V259.214Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M111.711 259.214H93.1538V240.378H111.711V259.214Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M93.1542 259.214H74.5967V240.378H93.1542V259.214Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M74.5966 259.214H56.0391V240.378H74.5966V259.214Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M297.287 240.378H278.729V221.542H297.287V240.378Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M185.942 240.378H167.384V221.542H185.942V240.378Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M167.384 240.378H148.827V221.542H167.384V240.378Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M130.269 240.378H111.711V221.542H130.269V240.378Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M111.711 240.378H93.1538V221.542H111.711V240.378Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M93.1542 240.378H74.5967V221.542H93.1542V240.378Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M18.5575 221.542H0V202.705H18.5575V221.542Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M37.4813 221.542H18.9238V202.705H37.4813V221.542Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M18.5575 240.378H0V221.542H18.5575V240.378Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M18.5575 202.706H0V183.869H18.5575V202.706Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M315.84 221.542H297.282V202.705H315.84V221.542Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M297.287 221.542H278.729V202.705H297.287V221.542Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M278.729 221.542H260.171V202.705H278.729V221.542Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M297.287 202.706H278.729V183.869H297.287V202.706Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M185.942 202.706H167.384V183.869H185.942V202.706Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M167.384 202.706H148.827V183.869H167.384V202.706Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M130.269 202.706H111.711V183.869H130.269V202.706Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M111.711 202.706H93.1538V183.869H111.711V202.706Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M93.1542 202.706H74.5967V183.869H93.1542V202.706Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M204.499 183.87H185.941V165.034H204.499V183.87Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M185.942 183.87H167.384V165.034H185.942V183.87Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M111.711 183.87H93.1538V165.034H111.711V183.87Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M93.1542 183.87H74.5967V165.034H93.1542V183.87Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M74.5966 183.87H56.0391V165.034H74.5966V183.87Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M223.057 165.033H204.499V146.197H223.057V165.033Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M204.499 165.033H185.941V146.197H204.499V165.033Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M148.827 165.033H130.269V146.197H148.827V165.033Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M93.1542 165.033H74.5967V146.197H93.1542V165.033Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M74.5966 165.033H56.0391V146.197H74.5966V165.033Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M56.0389 165.033H37.4814V146.197H56.0389V165.033Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M352.954 146.197H334.397V127.361H352.954V146.197Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M241.614 146.197H223.057V127.361H241.614V146.197Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M223.057 146.197H204.499V127.361H223.057V146.197Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M148.827 146.197H130.269V127.361H148.827V146.197Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M130.269 146.197H111.711V127.361H130.269V146.197Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M352.954 127.361H334.397V108.525H352.954V127.361Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M334.397 127.361H315.839V108.525H334.397V127.361Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M260.172 127.361H241.614V108.525H260.172V127.361Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M241.614 127.361H223.057V108.525H241.614V127.361Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M148.827 127.361H130.269V108.525H148.827V127.361Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M130.269 127.361H111.711V108.525H130.269V127.361Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M111.711 127.361H93.1538V108.525H111.711V127.361Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M334.397 108.525H315.839V89.6888H334.397V108.525Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M315.84 108.525H297.282V89.6888H315.84V108.525Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M278.729 108.525H260.171V89.6888H278.729V108.525Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M260.172 108.525H241.614V89.6888H260.172V108.525Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M130.269 108.525H111.711V89.6888H130.269V108.525Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M111.711 108.525H93.1538V89.6888H111.711V108.525Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M315.84 89.689H297.282V70.8528H315.84V89.689Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M278.729 89.689H260.171V70.8528H278.729V89.689Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M111.711 89.689H93.1538V70.8528H111.711V89.689Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M18.9242 70.8525H0.366699V52.0164H18.9242V70.8525Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M352.954 52.0166H334.397V33.1805H352.954V52.0166Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M241.614 52.0166H223.057V33.1805H241.614V52.0166Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M223.057 52.0166H204.499V33.1805H223.057V52.0166Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M204.499 52.0166H185.941V33.1805H204.499V52.0166Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M37.4813 52.0166H18.9238V33.1805H37.4813V52.0166Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M18.9242 52.0166H0.366699V33.1805H18.9242V52.0166Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M315.84 33.1802H297.282V14.3441H315.84V33.1802Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M278.729 33.1802H260.171V14.3441H278.729V33.1802Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M223.057 33.1802H204.499V14.3441H223.057V33.1802Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M204.499 33.1802H185.941V14.3441H204.499V33.1802Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M185.942 33.1802H167.384V14.3441H185.942V33.1802Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M56.0389 33.1802H37.4814V14.3441H56.0389V33.1802Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M37.4813 33.1802H18.9238V14.3441H37.4813V33.1802Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M18.9242 33.1802H0.366699V14.3441H18.9242V33.1802Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M334.397 14.3442H315.839V-4.49188H334.397V14.3442Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M315.84 14.3442H297.282V-4.49188H315.84V14.3442Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M278.729 14.3442H260.171V-4.49188H278.729V14.3442Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M260.172 14.3442H241.614V-4.49188H260.172V14.3442Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M204.499 14.3442H185.941V-4.49188H204.499V14.3442Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M185.942 14.3442H167.384V-4.49188H185.942V14.3442Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M167.384 14.3442H148.827V-4.49188H167.384V14.3442Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M74.5966 14.3442H56.0391V-4.49188H74.5966V14.3442Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M56.0389 14.3442H37.4814V-4.49188H56.0389V14.3442Z"
+                fill="#ECD979"
+              />
+              <path
+                d="M37.4813 14.3442H18.9238V-4.49188H37.4813V14.3442Z"
+                fill="#ECD979"
+              />
+            </g>
+            <defs>
+              <clipPath id="clip0_37_3072">
+                <rect
+                  width="595"
+                  height="528"
+                  fill="white"
+                  transform="translate(0 -61)"
+                />
+              </clipPath>
+            </defs>
+          </svg>
+        </div>
+      </div>
     </footer>
   </body>
 </html>
